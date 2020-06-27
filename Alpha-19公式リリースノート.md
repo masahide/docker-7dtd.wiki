@@ -1,4 +1,4 @@
-# **[Alpha 19公式リリースノート](https://7daystodie.com/a19-official-release-notes/)(googlle翻訳)**
+このページは、 [https://7daystodie.com/a19-official-release-notes/](https://7daystodie.com/a19-official-release-notes/) の googlle翻訳です。
 
 ## **線形色空間照明**
 
