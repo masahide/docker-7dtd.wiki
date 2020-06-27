@@ -1,4 +1,4 @@
-このページは、 [A19 Official Release Notes](https://7daystodie.com/a19-official-release-notes/) の googlle翻訳です。
+このページは、 [A19 Official Release Notes](https://7daystodie.com/a19-official-release-notes/) の Google翻訳です。
 
 ## **線形色空間照明**
 
